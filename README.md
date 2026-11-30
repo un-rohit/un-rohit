@@ -126,23 +126,22 @@ unrohit@stark-tower:~$ system --diagnostics --full
 
 ---
 
-## `>_ DEPLOYED WEAPONS`
+## `>_ FEATURED PROJECTS`
 
 <div align="center">
 
 | ⚙️ | PROJECT | MISSION BRIEF | STACK |
 |:---:|:--------|:--------------|:------|
-| 🤖 | **[JARVIS](https://github.com/un-rohit/Mega_Project_Jarvis)** | AI voice assistant — wake word, news feeds, music, OpenAI chat | `Python` `OpenAI API` `Speech Recognition` `gTTS` |
-| 💬 | **[NexusChat](https://github.com/un-rohit)** | Real-time 1:1 + group chat, JWT auth, live typing, Redis cache | `Node.js` `Socket.IO` `MongoDB` `Redis` `JWT` |
-| 🏫 | **[GMIIT IMS](https://github.com/un-rohit)** | Full-stack Institute Management System + PDF gen + mobile app | `Next.js` `TypeScript` `Prisma` `MySQL` `React Native` |
-| 📊 | **[DS Dashboard](https://github.com/un-rohit)** | Data Science salary analysis & interactive visualization | `Python` `Pandas` `Tableau` |
-| 📚 | **[LibraSystem](https://github.com/un-rohit)** | CLI-based library management with full CRUD operations | `C++` |
+| 🪟 | **[Translucent Copilot](https://github.com/un-rohit/Translucent-Copilot)** | Windows AI assistant distribution with x64 and ARM64 installers, portable builds, and MSIX packages | `PowerShell` `Windows` |
+| ⚡ | **[Turbo Download Manager Pro](https://github.com/un-rohit/Turbo-Download-Manager-Pro)** | Windows download manager with multi-adapter downloads and a companion browser extension | `Node.js` `Manifest V3` |
+| 🤖 | **[JArvis](https://github.com/un-rohit/JArvis)** | Cross-platform voice assistant with Gemini Live and configurable local or hosted AI providers | `Python` `AI` `Voice` |
+| 🌾 | **[ANAJ](https://github.com/un-rohit/Anaj)** | Agricultural procurement platform for farmers, with mobile and web apps, admin tools, and an API | `React Native` `Next.js` `Node.js` `PostgreSQL` |
 
 </div>
 
 ---
 
-## `>_ MISSION STATS`
+## `>_ LIVE GITHUB STATS`
 
 <div align="center">
 
@@ -154,6 +153,8 @@ unrohit@stark-tower:~$ system --diagnostics --full
 </div>
 
 ---
+**Account snapshot (30 Nov 2026):** `45 public repositories` · `34 original repositories` · `4 stars` · `2 forks` · `2 followers`
+
 ## `>_ CONTRIBUTION GRAPH`
 
 <div align="center">
@@ -238,7 +239,7 @@ unrohit@stark-tower:~$ system --diagnostics --full
 _**"Part of the journey is the end."**_ — Tony Stark ⚙️
 
 ![Visitors](https://komarev.com/ghpvc/?username=un-rohit&color=C0392B&style=flat-square&label=PROFILE+VIEWS)
-![Stars](https://img.shields.io/github/stars/un-rohit?color=DAA520&style=flat-square&label=TOTAL+STARS)
+[![Followers](https://img.shields.io/github/followers/un-rohit?color=DAA520&style=flat-square&label=FOLLOWERS)](https://github.com/un-rohit?tab=followers)
 
 </div>
 

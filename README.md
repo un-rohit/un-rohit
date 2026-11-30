@@ -132,6 +132,8 @@ unrohit@stark-tower:~$ system --diagnostics --full
 
 | ⚙️ | PROJECT | MISSION BRIEF | STACK |
 |:---:|:--------|:--------------|:------|
+| 🌐 | **[LiveCopilot](https://www.livecopilot.in/)** | Product website | — |
+| 🏫 | **[GMIIT](https://www.mygmiit.com/)** | Institute website | — |
 | 🪟 | **[Translucent Copilot](https://github.com/un-rohit/Translucent-Copilot)** | Windows AI assistant distribution with x64 and ARM64 installers, portable builds, and MSIX packages | `PowerShell` `Windows` |
 | ⚡ | **[Turbo Download Manager Pro](https://github.com/un-rohit/Turbo-Download-Manager-Pro)** | Windows download manager with multi-adapter downloads and a companion browser extension | `Node.js` `Manifest V3` |
 | 🤖 | **[JArvis](https://github.com/un-rohit/JArvis)** | Cross-platform voice assistant with Gemini Live and configurable local or hosted AI providers | `Python` `AI` `Voice` |
